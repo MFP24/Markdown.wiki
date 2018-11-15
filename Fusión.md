@@ -1,5 +1,6 @@
 
 ![Mido, el extraño hombre que nos guiará en la fusión de demonios.](https://github.com/MFP24/Markdown/blob/master/Images/Mido.jpg)
+
 La fusión es una de las mecánicas principales de la saga.
 Esta consiste en tomar dos demonios para crear uno solo. No obstante, cuenta con ciertas limitaciones.
 
