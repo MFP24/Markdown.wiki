@@ -10,8 +10,8 @@ Para realizar la fusion se necesita:
 3. En algunos casos, haber visto o derrotado al monstruo que queremos conseguir.
 
 Un ejemplo:
-En Shin Megami Tensei 4, podemos obtener dos demonios al principio del juego: "Lham Dearg" y "Chagrin".
+En Shin Megami Tensei 4, podemos obtener dos demonios al principio del juego: "[Lham Dearg](Lham Dearg)" y "Chagrin".
 Una vez el protagonista llgue al nivel 9, podemos fusionarlos a ambos en otro llamado "Zhu Tun She".
 
 La fusión permite que el monstruo resultante herede habilidades de los demonios que lo han formado.
-Por ejemplo, si Lham Dearg conoce "Lunge" y Chagrin conoce "Rapid Needle" (dos movimientos que conocen), el futuro Zhu Tun She podrá conocer ambos movimientos.
+Por ejemplo, si [Lham Dearg](Lham Dearg) conoce "Lunge" y Chagrin conoce "Rapid Needle" (dos movimientos que conocen), el futuro Zhu Tun She podrá conocer ambos movimientos.
